@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openapi-mock-server"
+version = "0.1.0"
+description = "Zero-config OpenAPI 3.x mock server with realistic schema generation, request validation, and sample/schema CLI tools"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [
+    { name = "fegadetejal99", email = "333630246+fegadetejal99@users.noreply.github.com" },
+]
+keywords = ["openapi", "swagger", "mock", "server", "testing", "cli", "fastapi", "springdoc"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Testing",
+    "Topic :: Internet :: WWW/HTTP :: HTTP Servers",
+]
+dependencies = [
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[project.scripts]
+openapi-mock-server = "openapi_mock_server.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/fegadetejal99/openapi-mock-server"
+Repository = "https://github.com/fegadetejal99/openapi-mock-server"
+Issues = "https://github.com/fegadetejal99/openapi-mock-server/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
