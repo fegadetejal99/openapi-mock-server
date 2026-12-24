@@ -1,0 +1,10 @@
+{
+  "id": "550e8400-e29b-41d4-a716-446655440000",
+  "customer_email": "maya.patel@example.com",
+  "status": "confirmed",
+  "total": 149.95,
+  "item_count": 2,
+  "paid": true,
+  "created_at": "2026-08-19T14:22:00Z",
+  "tracking_url": "https://example.com/track/ORD-1042"
+}
